@@ -15,7 +15,4 @@ app.get("/login",(req,res)=>{
     res.send("<h2>plzz login site</h2>")
 })
 
-app.listen(process.env.PORT,()=>{
-    console.log(`lisaning on port `);
-    
-})
+app.listen(process.env.PORT)
