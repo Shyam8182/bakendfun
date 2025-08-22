@@ -15,4 +15,4 @@ app.get("/login",(req,res)=>{
     res.send("<h2>plzz login site</h2>")
 })
 
-app.listen(process.env.PORT)
+app.listen(process.env.PORT || 5000)
