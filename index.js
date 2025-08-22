@@ -10,7 +10,7 @@ app.get("/",(req,res)=>{
 
 })
 app.get("/bholu",(req,res)=>{
-    res.send("<h1>wellcome sala bhehen ka shot</h1>")
+    res.json({name:"bholu",age:20,},{name:"babu",age:20})
 })
 
 app.get("/babu",(req,res)=>{
