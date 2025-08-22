@@ -1,0 +1,19 @@
+{
+  "name": "chai-or-node",
+  "version": "1.0.0",
+  "description": "chai or shyam ",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "chai",
+    "node"
+  ],
+  "author": "shyam zapda",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  }
+}
